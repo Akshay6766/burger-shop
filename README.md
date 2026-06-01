@@ -8,6 +8,26 @@ Café billing Point of Sale — React + TypeScript frontend, Go backend, SQLite 
 - [Node.js](https://nodejs.org/) 18+ (includes npm)
 - CGO enabled (required for SQLite on Windows — default with Go installer)
 
+## Push to GitHub
+
+Repository: [github.com/akshay6766/burger-shop](https://github.com/akshay6766/burger-shop)
+
+```powershell
+# One-time: log in to GitHub
+gh auth login
+
+# Create the remote repo and push (from project root)
+cd C:\Users\6766s\burger-shop
+gh repo create burger-shop --public --source=. --remote=origin --push
+```
+
+If the repo already exists on GitHub:
+
+```powershell
+git remote add origin https://github.com/akshay6766/burger-shop.git
+git push -u origin main
+```
+
 ## Quick start (localhost)
 
 Open **two terminals** from the project root.
