@@ -1,0 +1,8 @@
+node_modules/
+dist/
+backend/data/
+*.exe
+.env
+.DS_Store
+*.tsbuildinfo
+frontend/node_modules/.vite/
